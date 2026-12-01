@@ -29,7 +29,7 @@ class ContentAuditTest {
         val units = LingoContent.units
         val lessons = LingoContent.lessons
         check(units.size == 6, "expected 6 units, got ${units.size}")
-        check(lessons.size == 20, "expected 20 lessons, got ${lessons.size}")
+        check(lessons.size == 21, "expected 21 lessons, got ${lessons.size}")
         check(units.map { it.id }.distinct().size == units.size, "unit ids must be unique")
         check(units.all { it.lessons.isNotEmpty() }, "every unit needs at least one lesson")
         check(
@@ -48,7 +48,7 @@ class ContentAuditTest {
 
         val creativeTasks = lessons
             .flatMap { lesson -> lesson.exercises.filter { it.kind == ExerciseKind.WRITE } }
-        check(creativeTasks.size == 20, "expected 20 creative tasks, got ${creativeTasks.size}")
+        check(creativeTasks.size == 21, "expected 21 creative tasks, got ${creativeTasks.size}")
         creativeTasks.forEach { task ->
             check(task.minWords > 0, "${task.id} needs a word target")
             check(task.checklist.size >= 3, "${task.id} needs at least 3 success criteria")

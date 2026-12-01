@@ -177,6 +177,14 @@ object CutsceneContent {
                 SparkChip("Be honest", "I don't know yet, but here's how I'd find out."),
             ),
         ),
+        "u6-l6" to LessonSpark(
+            prompt = "How would you share a quick tech update without rambling?",
+            chips = listOf(
+                SparkChip("Outcome first", "Shipped the fix for offline drafts; ready for QA."),
+                SparkChip("Clear blocker", "Blocked on test credentials — can someone refresh them?"),
+                SparkChip("Scoped ETA", "Found one edge case in sync; aiming to wrap up by 4 p.m."),
+            ),
+        ),
     )
 
     fun sparkFor(lessonId: String): LessonSpark? = sparks[lessonId]

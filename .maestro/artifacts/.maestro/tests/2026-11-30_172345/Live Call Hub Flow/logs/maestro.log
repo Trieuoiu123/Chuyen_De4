@@ -1,0 +1,29 @@
+17:24:19.183 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+17:24:19.183 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+17:24:19.199 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+17:24:19.199 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+17:24:19.199 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.lingo.app" with clear state RUNNING
+17:24:19.215 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.lingo.app
+17:24:20.345 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.lingo.app
+17:24:20.345 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.lingo.app app during launch
+17:24:20.405 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.lingo.app" with clear state COMPLETED
+17:24:20.406 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on (Optional) "Skip intro" RUNNING
+17:24:23.040 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Skip intro, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[245,45][300,59], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=245, y=45, width=55, height=14))
+17:24:24.598 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+17:24:24.604 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (272, 52) using hierarchy based logic for wait
+17:24:25.564 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+17:24:25.564 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on (Optional) "Skip intro" COMPLETED
+17:24:25.564 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "TODAY'S LESSON" is visible RUNNING
+17:24:25.670 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "TODAY'S LESSON" is visible COMPLETED
+17:24:25.670 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Call" RUNNING
+17:24:25.773 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Call, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[190,583][243,594], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=190, y=583, width=53, height=11))
+17:24:26.952 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+17:24:26.965 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (216, 588) using hierarchy based logic for wait
+17:24:28.124 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+17:24:28.124 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Call" COMPLETED
+17:24:28.124 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "Calls are offline in this build|HOW LIVE CALLS WORK|YOUR LEVEL" is visible RUNNING
+17:24:28.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "Calls are offline in this build|HOW LIVE CALLS WORK|YOUR LEVEL" is visible COMPLETED
+17:24:28.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 03-call-hub-screen RUNNING
+17:24:28.218 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+17:24:28.225 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+17:24:28.262 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 03-call-hub-screen COMPLETED

@@ -1,0 +1,35 @@
+appId: com.lingo.app
+name: Core Learning and Quiz Loop
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    text: "Skip intro"
+    optional: true
+- extendedWaitUntil:
+    visible: "TODAY'S LESSON"
+    timeout: 10000
+- tapOn: "Learn"
+- extendedWaitUntil:
+    visible: "Introducing Yourself"
+    timeout: 5000
+- takeScreenshot: 02-learn-screen
+- tapOn: "Introducing Yourself"
+- tapOn:
+    text: "Skip intro"
+    optional: true
+- extendedWaitUntil:
+    visible: "LESSON"
+    timeout: 5000
+- takeScreenshot: 02-lesson-screen
+- back
+- tapOn: "Practice"
+- extendedWaitUntil:
+    visible: "Daily challenge"
+    timeout: 5000
+- takeScreenshot: 02-practice-screen
+- tapOn: "Daily challenge"
+- extendedWaitUntil:
+    visible: "Daily challenge|Check answer"
+    timeout: 5000
+- takeScreenshot: 02-quiz-screen

@@ -1,0 +1,17 @@
+appId: com.lingo.app
+name: Onboarding and First Launch Flow
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Skip intro|TODAY'S LESSON|YOUR FIRST STEP"
+    timeout: 10000
+- takeScreenshot: 01-launch-cutscene
+- tapOn:
+    text: "Skip intro"
+    optional: true
+- extendedWaitUntil:
+    visible: "TODAY'S LESSON|YOUR FIRST STEP"
+    timeout: 10000
+- assertVisible: "SMARTEL"
+- takeScreenshot: 01-onboarding-landing

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="Lingo_API_35" tests="3" failures="0" time="38.95" timestamp="2026-12-01T09:04:14">
+    <testcase id="Onboarding and First Launch Flow" name="Onboarding and First Launch Flow" classname="Onboarding and First Launch Flow" file=".maestro\01-onboarding-login.yaml" time="9.365" timestamp="2026-12-01T09:04:14" status="SUCCESS"/>
+    <testcase id="Core Learning and Quiz Loop" name="Core Learning and Quiz Loop" classname="Core Learning and Quiz Loop" file=".maestro\02-learning-quiz-loop.yaml" time="19.844" timestamp="2026-12-01T09:04:23" status="SUCCESS"/>
+    <testcase id="Live Call Hub Flow" name="Live Call Hub Flow" classname="Live Call Hub Flow" file=".maestro\03-live-call-hub.yaml" time="9.714" timestamp="2026-12-01T09:04:43" status="SUCCESS"/>
+  </testsuite>
+</testsuites>

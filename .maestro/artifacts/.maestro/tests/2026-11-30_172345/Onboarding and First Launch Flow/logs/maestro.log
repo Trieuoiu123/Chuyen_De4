@@ -1,0 +1,27 @@
+17:23:51.717 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+17:23:51.718 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+17:23:51.731 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+17:23:51.731 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+17:23:51.731 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.lingo.app" with clear state RUNNING
+17:23:51.746 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.lingo.app
+17:23:53.000 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.lingo.app
+17:23:53.008 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.lingo.app app during launch
+17:23:53.134 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.lingo.app" with clear state COMPLETED
+17:23:53.135 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "Skip intro|TODAY'S LESSON|YOUR FIRST STEP" is visible RUNNING
+17:23:56.122 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "Skip intro|TODAY'S LESSON|YOUR FIRST STEP" is visible COMPLETED
+17:23:56.122 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 01-launch-cutscene RUNNING
+17:23:56.125 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+17:23:56.139 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+17:23:56.469 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 01-launch-cutscene COMPLETED
+17:23:56.469 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on (Optional) "Skip intro" RUNNING
+17:23:57.131 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Skip intro, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[245,45][300,59], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=245, y=45, width=55, height=14))
+17:23:58.332 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+17:23:58.338 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (272, 52) using hierarchy based logic for wait
+17:23:59.209 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+17:23:59.209 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on (Optional) "Skip intro" COMPLETED
+17:23:59.210 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "TODAY'S LESSON|YOUR FIRST STEP" is visible RUNNING
+17:23:59.303 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "TODAY'S LESSON|YOUR FIRST STEP" is visible COMPLETED
+17:23:59.303 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 01-onboarding-landing RUNNING
+17:23:59.304 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+17:23:59.305 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+17:23:59.357 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 01-onboarding-landing COMPLETED

@@ -38,6 +38,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -108,7 +111,12 @@ fun LessonScreen(
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(Paper)
-                    .clickable(onClick = onClose),
+                    .clickable(
+                        onClickLabel = "Close lesson",
+                        role = Role.Button,
+                        onClick = onClose,
+                    )
+                    .semantics { contentDescription = "Close lesson" },
                 contentAlignment = Alignment.Center,
             ) {
                 Text("←", fontSize = 18.sp, color = Ink)

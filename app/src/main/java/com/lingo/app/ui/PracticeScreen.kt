@@ -38,6 +38,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -322,7 +323,7 @@ private fun ReviewWorkoutCard(
                     onClick = onOpenReview,
                 )
             } else {
-                Modifier
+                Modifier.semantics(mergeDescendants = true) {}
             },
         )
     Surface(
@@ -351,7 +352,7 @@ private fun ReviewWorkoutCard(
                     text = if (hasItems) {
                         "$count waiting · start with ${minOf(5, count)}"
                     } else {
-                        "Missed questions will collect here for a quick review."
+                        "Missed lesson or quiz questions collect here automatically."
                     },
                     style = MaterialTheme.typography.bodySmall,
                     color = InkSoft,
@@ -466,7 +467,12 @@ private fun LabCard(
         Row(verticalAlignment = Alignment.CenterVertically) {
             Sticker(kind = sticker, size = 32.dp, elevated = false)
             Spacer(Modifier.weight(1f))
-            Text("↗", fontSize = 15.sp, color = accent.copy(alpha = 0.55f))
+            Text(
+                text = "↗",
+                fontSize = 15.sp,
+                color = accent.copy(alpha = 0.55f),
+                modifier = Modifier.clearAndSetSemantics {},
+            )
         }
         Spacer(Modifier.weight(1f))
         Text(title, style = MaterialTheme.typography.titleMedium, color = accent)
@@ -509,7 +515,12 @@ private fun ModeCard(
             ) {
                 Sticker(kind = sticker, size = 37.dp, elevated = false)
                 Spacer(Modifier.weight(1f))
-                Text("↗", fontSize = 16.sp, color = accent.copy(alpha = 0.55f))
+                Text(
+                    text = "↗",
+                    fontSize = 16.sp,
+                    color = accent.copy(alpha = 0.55f),
+                    modifier = Modifier.clearAndSetSemantics {},
+                )
             }
             Spacer(Modifier.weight(1f))
             Text(title, style = MaterialTheme.typography.titleMedium, color = accent)

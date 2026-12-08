@@ -37,6 +37,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
@@ -125,7 +127,12 @@ fun ReviewScreen(
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(Paper)
-                    .clickable(onClickLabel = backLabel, onClick = onClose),
+                    .clickable(
+                        onClickLabel = backLabel,
+                        role = Role.Button,
+                        onClick = onClose,
+                    )
+                    .semantics { contentDescription = backLabel },
                 contentAlignment = Alignment.Center,
             ) {
                 Text("←", fontSize = 18.sp, color = Ink)
@@ -253,6 +260,7 @@ private fun ReviewEmptyState(
         modifier = Modifier
             .fillMaxSize()
             .background(Cream)
+            .verticalScroll(rememberScrollState())
             .statusBarsPadding()
             .navigationBarsPadding()
             .padding(horizontal = 28.dp),
@@ -266,10 +274,11 @@ private fun ReviewEmptyState(
             style = MaterialTheme.typography.displaySmall,
             color = Ink,
             textAlign = TextAlign.Center,
+            modifier = Modifier.semantics { heading() },
         )
         Spacer(Modifier.height(8.dp))
         Text(
-            text = "Missed questions will collect here for a quick review.",
+            text = "Missed questions from lessons or quizzes collect here. Two right answers in a row clear them.",
             style = MaterialTheme.typography.bodyLarge,
             color = Muted,
             textAlign = TextAlign.Center,

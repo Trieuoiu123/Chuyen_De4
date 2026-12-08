@@ -39,6 +39,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -137,7 +140,12 @@ fun QuizScreen(
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(Paper)
-                    .clickable(onClick = onClose),
+                    .clickable(
+                        onClickLabel = "Close quiz",
+                        role = Role.Button,
+                        onClick = onClose,
+                    )
+                    .semantics { contentDescription = "Close quiz" },
                 contentAlignment = Alignment.Center,
             ) {
                 Text("←", fontSize = 18.sp, color = Ink)
